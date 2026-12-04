@@ -5,13 +5,13 @@
     "name": "那面墙",
     "description": "把一面釉面瓷砖墙戴在手腕上。小时与分钟由砖格中的色彩拼成，手写便签显示星期与日期，底部弧形标注电量。提供三组配色，以及“时间日期电量”和“仅时间”两种布局，包含亮屏与彩色息屏。免费分享，当前适配小米手环 11 NFC。",
     "preview": [
-      "media/preview-aod.png",
       "media/preview-color-1.png",
       "media/preview-color-2.png",
-      "media/preview-color-3.png"
+      "media/preview-color-3.png",
+      "media/preview-aod.png"
     ],
-    "icon": "media/icon-800x800.webp",
-    "cover": "media/cover-1200x800.webp",
+    "icon": "media/That-Wall-Icon.webp",
+    "cover": "media/That-Wall-Cover.webp",
     "author": [
       {
         "name": "ymuye61",
@@ -19,7 +19,18 @@
       }
     ]
   },
-  "links": [],
+  "links": [
+    {
+      "title": "廿八小红书主页",
+      "url": "https://xhslink.cn/o/7vNp3ioS5EN",
+      "icon": "link"
+    },
+    {
+      "title": "那面墙 设计思路",
+      "url": "https://xhslink.cn/o/7kj85XCwjWH",
+      "icon": "link"
+    }
+  ],
   "downloads": {
     "xmb11nfc": {
       "version": "1.1.0",
