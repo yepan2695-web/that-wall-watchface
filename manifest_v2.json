@@ -36,6 +36,21 @@
       "version": "1.1.0",
       "file_name": "downloads/那面墙-Band11-v1.bin",
       "versionCode": 65792
+    },
+    "xmb11": {
+      "version": "1.1.0",
+      "file_name": "downloads/那面墙-Band11-v1.bin",
+      "versionCode": 65792
+    },
+    "xmb10nfc": {
+      "version": "1.1.0",
+      "file_name": "downloads/那面墙-Band11-v1.bin",
+      "versionCode": 65792
+    },
+    "xmb10": {
+      "version": "1.1.0",
+      "file_name": "downloads/那面墙-Band11-v1.bin",
+      "versionCode": 65792
     }
   },
   "ext": {}
