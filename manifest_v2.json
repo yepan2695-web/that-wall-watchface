@@ -52,19 +52,19 @@
       "versionCode": 65792
     },
     "xmb9p": {
-      "version": "1.0.0",
+      "version": "1.0.2",
       "file_name": "downloads/那面墙-Band9Pro-10Pro.bin",
-      "versionCode": 65536
+      "versionCode": 65538
     },
     "xmb10p": {
-      "version": "1.0.0",
+      "version": "1.0.2",
       "file_name": "downloads/那面墙-Band9Pro-10Pro.bin",
-      "versionCode": 65536
+      "versionCode": 65538
     },
     "xmrw6": {
-      "version": "1.0.0",
+      "version": "1.0.1",
       "file_name": "downloads/那面墙-REDMI-Watch-6.bin",
-      "versionCode": 65536
+      "versionCode": 65537
     }
   },
   "ext": {}
